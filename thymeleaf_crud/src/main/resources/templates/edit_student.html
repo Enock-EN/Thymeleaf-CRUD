@@ -1,0 +1,6 @@
+<form th:action="@{/save}" th:object="${student}" method="post">
+    <input type="hidden" th:field="*{id}" />
+    Name: <input type="text" th:field="*{name}" />
+    Age: <input type="number" th:field="*{age}" />
+    <button type="submit">Update</button>
+</form>
